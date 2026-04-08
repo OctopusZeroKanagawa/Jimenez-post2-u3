@@ -141,7 +141,6 @@ body {
   padding: 1.5rem;
   overflow-y: auto;
 }
-/* Grid responsivo: 4 cols en escritorio, menos en pantallas más pequeñas */
 .stats-row {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
@@ -220,7 +219,6 @@ body {
 .project-table tbody tr:hover {
   background: #f0f7fa;
 }
-/* Badges de estado */
 .badge {
   padding: 2px 8px;
   border-radius: 2rem;
@@ -239,7 +237,7 @@ body {
   background: #ffebee;
   color: #c62828;
 }
-/* Lista de actividad */
+
 .activity-list {
   list-style: none;
   display: flex;
